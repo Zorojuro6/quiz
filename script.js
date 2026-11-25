@@ -1,8 +1,9 @@
+const URL_API = "http://127.0.0.1:5000/questions";
 let questions = [];
 
 async function demarrer() {
     try {
-        const reponse = await fetch("questions.json");
+        const reponse = await fetch(URL_API);
         if (!reponse.ok) {
             throw new Error(`Erreur HTTP ${reponse.status}`);
         }
