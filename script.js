@@ -10,7 +10,7 @@ async function demarrer() {
         questions = await reponse.json();
         afficher(0);
     } catch(erreur) {
-        zoneQuestion.textContent = "Impossible de charger les questions.";
+        zoneQuestion.textContent = "Chargement des questions...";
         console.error(erreur);
     }
 }
