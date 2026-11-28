@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:5000";
+const API = "https://quiz-api-zmqj.onrender.com";
 let questions = [];
 
 async function demarrer() {
